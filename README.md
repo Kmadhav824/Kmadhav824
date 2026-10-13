@@ -15,7 +15,7 @@
 
 ## About Me
 
-I am an Electronics & Communication Engineering undergraduate with a strong interest in backend engineering, system design, and infrastructure tooling. I focus on building projects that resemble real-world production systems, handling processes, deployments, APIs, and failure scenarios rather than only front-end features.
+I am an Electronics & Communication Engineering graduate with a strong interest in backend engineering, system design, and infrastructure tooling. I focus on building projects that resemble real-world production systems, handling processes, deployments, APIs, and failure scenarios rather than only front-end features.
 
 ---
 
